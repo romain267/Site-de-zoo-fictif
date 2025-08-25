@@ -1,0 +1,22 @@
+[
+  {
+    "libZone": "Zone Aquatique",
+    "image": "zone_illustration.jpg"
+  },
+  {
+    "libZone": "Ferme",
+    "image": "zone_illustration.jpg"
+  },
+  {
+    "libZone": "Voilère des Oiseaux",
+    "image": "zone_illustration.jpg"
+  },
+  {
+    "libZone": "Terre des lions",
+    "image": "zone_illustration.jpg"
+  },
+  {
+    "libZone": "Bois des Fauves",
+    "image": "zone_illustration.jpg"
+  }
+]
